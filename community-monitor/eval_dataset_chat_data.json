@@ -1,0 +1,370 @@
+{
+  "categories": [
+    "重要进展",
+    "bug反馈",
+    "负面情绪",
+    "无价值信息"
+  ],
+  "items": [
+    {
+      "id": 2,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "槐序",
+      "content": "我拉一个用于获取群消息的小号进来哈",
+      "label": "重要进展",
+      "label_reason": "同步拉取群消息小号接入进展"
+    },
+    {
+      "id": 4,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "谁改的",
+      "label": "无价值信息",
+      "label_reason": "简短追问无独立信息"
+    },
+    {
+      "id": 5,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "发布器现在卡在第二个点：线上 /opt/goldbach-web/desk.py 被手工改过（不是 Git 版本），发布器出于保护拒绝覆盖。怎么处理？",
+      "label": "bug反馈",
+      "label_reason": "发布器被线上手工改动阻塞报错"
+    },
+    {
+      "id": 6,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "恢复成git版本了",
+      "label": "重要进展",
+      "label_reason": "已恢复为Git版本"
+    },
+    {
+      "id": 7,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "符华上仙",
+      "content": "强行覆盖新版吧",
+      "label": "重要进展",
+      "label_reason": "给出线上处理决策"
+    },
+    {
+      "id": 8,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "要用git 提交流程，不要直接让ai上去改",
+      "label": "重要进展",
+      "label_reason": "明确团队发布规范"
+    },
+    {
+      "id": 11,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "槐序",
+      "content": "我确认了不是 我，我刚连上",
+      "label": "无价值信息",
+      "label_reason": "日常澄清回应"
+    },
+    {
+      "id": 12,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "Ember Edison",
+      "content": "我绝对没动过，我一直都在/tmp目录干活",
+      "label": "无价值信息",
+      "label_reason": "日常澄清回应"
+    },
+    {
+      "id": 13,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "纪溢",
+      "content": "也不是我",
+      "label": "无价值信息",
+      "label_reason": "简短否认"
+    },
+    {
+      "id": 14,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "千早爱音",
+      "content": "我在容器编呢",
+      "label": "无价值信息",
+      "label_reason": "简短状态闲聊"
+    },
+    {
+      "id": 15,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "太恐怖了 这么多人用ai操作",
+      "label": "负面情绪",
+      "label_reason": "对多人用AI直接操作表示担忧吐槽"
+    },
+    {
+      "id": 16,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "居然没崩，说明我这个架构还是不错的（",
+      "label": "无价值信息",
+      "label_reason": "调侃自夸闲聊"
+    },
+    {
+      "id": 18,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "纪溢",
+      "content": "现在还有程序员不用git交吗？",
+      "label": "负面情绪",
+      "label_reason": "吐槽不满不走Git流程"
+    },
+    {
+      "id": 19,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "纪溢",
+      "content": "那确实很好[强]",
+      "label": "无价值信息",
+      "label_reason": "简短夸奖水群"
+    },
+    {
+      "id": 20,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "很早就做好了各种发布skill 让发布ci规范起来",
+      "label": "重要进展",
+      "label_reason": "同步已完成的发布CI规范能力"
+    },
+    {
+      "id": 21,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "千早爱音",
+      "content": "确实哈哈",
+      "label": "无价值信息",
+      "label_reason": "简短附和"
+    },
+    {
+      "id": 23,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "千早爱音",
+      "content": "我们的组织真的做好准备有迎接这波流量吗",
+      "label": "负面情绪",
+      "label_reason": "对承接流量的焦虑担忧"
+    },
+    {
+      "id": 24,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "千早爱音",
+      "content": "[表情]",
+      "label": "无价值信息",
+      "label_reason": "纯表情"
+    },
+    {
+      "id": 25,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "lifesize",
+      "content": "目前看来还是能承受的，翻倍应该也可以",
+      "label": "重要进展",
+      "label_reason": "评估当前系统容量可承受翻倍流量"
+    },
+    {
+      "id": 29,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "符华上仙",
+      "content": "不好意思，我查到了，是我这边操作的。而且应该还有一些手动痕迹，我看看能否重新提个git版本覆盖掉",
+      "label": "bug反馈",
+      "label_reason": "定位线上手动改动原因并计划修复"
+    },
+    {
+      "id": 33,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "张小路",
+      "content": "ci 现在卡任务结束后的 github 发布，堆了 1200 个任务，跑任务本身不是瓶颈",
+      "label": "bug反馈",
+      "label_reason": "CI在GitHub发布阶段严重积压阻塞"
+    },
+    {
+      "id": 35,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "张小路",
+      "content": "优化上线了，观测一小时能 push 740 个任务，相比之前快了 3.3 倍",
+      "label": "重要进展",
+      "label_reason": "CI优化上线性能提升3.3倍"
+    },
+    {
+      "id": 36,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "纪溢",
+      "content": "nb",
+      "label": "无价值信息",
+      "label_reason": "简短感叹"
+    },
+    {
+      "id": 37,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "张小路",
+      "content": "能看到仓库 commits 涨的比较快了",
+      "label": "重要进展",
+      "label_reason": "反馈优化后仓库提交增速见效"
+    },
+    {
+      "id": 38,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "张小路",
+      "content": "积压的太多了，要搞一个多小时",
+      "label": "负面情绪",
+      "label_reason": "吐槽积压任务过多耗时久"
+    },
+    {
+      "id": 39,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "张小路",
+      "content": "#6520 具体优化是这个",
+      "label": "重要进展",
+      "label_reason": "同步具体优化PR编号"
+    },
+    {
+      "id": 40,
+      "group_id": 1,
+      "group_name": "Goldbach网站程序维护群",
+      "sender_name": "张小路",
+      "content": "怪不得上游搞了个能让用户自己 batch 提交的功能，git 瓶颈很厉害",
+      "label": "bug反馈",
+      "label_reason": "指出Git提交瓶颈问题"
+    },
+    {
+      "id": 105,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "槐序",
+      "content": "目前我在做的是这样的，就是交叉验证嘛，不过目前还是为了保持服务器的稳定性而没有改原ci路径，所以现在会经过两次验证:用户的交叉验证和服务器端ci验证",
+      "label": "重要进展",
+      "label_reason": "同步交叉验证方案当前架构进展"
+    },
+    {
+      "id": 106,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "槐序",
+      "content": "等验证数据证明没问题之后，凌晨我们可以再切一下，ci服务器这一关如果前面确定没问题的话就可以去了，算力就解放了，换成分布式",
+      "label": "重要进展",
+      "label_reason": "同步分布式验证切换计划"
+    },
+    {
+      "id": 108,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "snomiao",
+      "content": "加油！！",
+      "label": "无价值信息",
+      "label_reason": "简短鼓励"
+    },
+    {
+      "id": 109,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "符华上仙",
+      "content": "这个阿里云确实有ESA和边缘计算，我也考虑过，不过跟CI服务器的状况有点不搭。目前够用的话就暂时没考虑这个了",
+      "label": "重要进展",
+      "label_reason": "给出技术选型评估结论"
+    },
+    {
+      "id": 110,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "snomiao",
+      "content": "有需要的話我可以幫忙研究这块 :D",
+      "label": "无价值信息",
+      "label_reason": "表态愿意协助"
+    },
+    {
+      "id": 111,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "张小路",
+      "content": "ci 现在没卡在算力上，卡在 git 提交了",
+      "label": "bug反馈",
+      "label_reason": "反馈CI卡在Git提交环节"
+    },
+    {
+      "id": 112,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "张小路",
+      "content": "堆了 1000 多任务没提交，都在任务验完了，最后 merge 这块，在搞 batch 了",
+      "label": "bug反馈",
+      "label_reason": "反馈千余任务堆积在merge阶段"
+    },
+    {
+      "id": 113,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "槐序",
+      "content": "嘶，卡在阿里云备案了",
+      "label": "负面情绪",
+      "label_reason": "因备案卡住表示头疼无奈"
+    },
+    {
+      "id": 114,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "槐序",
+      "content": "我这mcp上线被备案拦了[捂脸]",
+      "label": "负面情绪",
+      "label_reason": "上线受阻无奈吐槽"
+    },
+    {
+      "id": 118,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "6H",
+      "content": "我搞过",
+      "label": "无价值信息",
+      "label_reason": "简短闲聊"
+    },
+    {
+      "id": 120,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "6H",
+      "content": "上面绝大部分都是小题，astra一下午解决的水平",
+      "label": "无价值信息",
+      "label_reason": "技术闲聊评价"
+    },
+    {
+      "id": 121,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "张凯羿",
+      "content": "小题狂做.jpg",
+      "label": "无价值信息",
+      "label_reason": "玩梗水群"
+    },
+    {
+      "id": 123,
+      "group_id": 2,
+      "group_name": "哥猜-中心组",
+      "sender_name": "Zhexin",
+      "content": "妈呀，搜了一下我的毕业论文相关的题在上面",
+      "label": "无价值信息",
+      "label_reason": "个人感慨闲聊"
+    }
+  ]
+}
