@@ -1,0 +1,7 @@
+runtime/
+*.db
+*.db-shm
+*.db-wal
+chat_data_auth.json
+__pycache__/
+*.log

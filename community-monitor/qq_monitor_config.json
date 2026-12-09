@@ -1,0 +1,102 @@
+{
+  "db_path": "qq_group_messages.db",
+  "log_level": "INFO",
+  "api_timeout": 15.0,
+  "heartbeat_timeout": 90.0,
+  "reconnect_min_delay": 2.0,
+  "reconnect_max_delay": 60.0,
+  "backfill_page_size": 50,
+  "backfill_max_pages": 20,
+  "backfill_concurrency": 3,
+  "cold_start_pull_count": 20,
+  "napcat": {
+    "runtime_dir": "runtime/napcat",
+    "github_mirror": "",
+    "download_url": ""
+  },
+  "lagrange": {
+    "runtime_dir": "runtime/lagrange",
+    "github_mirror": "",
+    "download_url": "",
+    "sign_server_url": ""
+  },
+  "web": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "llm": {
+    "enabled": false,
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "categories": [
+      "重要进展",
+      "bug反馈",
+      "负面情绪",
+      "无价值信息"
+    ],
+    "system_prompt": "",
+    "batch_size": 10,
+    "poll_interval": 3.0,
+    "timeout": 30.0,
+    "classify_backfilled": false
+  },
+  "zhihu": {
+    "enabled": true,
+    "profile_dir": "runtime/zhihu_profile",
+    "headless": false,
+    "follow_enabled": true,
+    "keywords": [
+      "哥德巴赫猜想",
+      "歌德巴赫猜想"
+    ],
+    "question_urls": [],
+    "poll_interval_min": 600,
+    "poll_interval_max": 1200
+  },
+  "github": {
+    "enabled": true,
+    "repos": [
+      "CGandGameEngineLearner/goldbach-proofs"
+    ],
+    "token": "",
+    "use_gh_cli": true,
+    "include_issues": true,
+    "include_discussions": true,
+    "poll_interval": 180.0,
+    "per_page": 30
+  },
+  "accounts": [
+    {
+      "qq": 0,
+      "password": "",
+      "enabled": true,
+      "ws_url": "ws://127.0.0.1:3001",
+      "access_token": "",
+      "include_groups": [],
+      "exclude_groups": [],
+      "protocol": {
+        "mode": "napcat",
+        "command": "",
+        "cwd": "",
+        "startup_timeout": 180.0
+      }
+    },
+    {
+      "qq": 0,
+      "password": "",
+      "enabled": false,
+      "ws_url": "ws://127.0.0.1:3002",
+      "access_token": "",
+      "include_groups": [],
+      "exclude_groups": [],
+      "protocol": {
+        "mode": "napcat",
+        "command": "",
+        "cwd": "",
+        "startup_timeout": 180.0
+      }
+    }
+  ]
+}
